@@ -11,4 +11,3 @@ Platform Mastery — Tailored strategies for WhatsApp, Facebook, Instagram, TikT
 Automating Income — Systems to earn consistently without constant hustle
 Diagnosing & Fixing Problems — A bottleneck diagnostic for when things aren't working
 
-Core philosophy: relationship over transaction, value before promotion, systems over hustle.
